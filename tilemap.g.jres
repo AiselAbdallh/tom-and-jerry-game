@@ -1,0 +1,105 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "baseTransparency16"
+    },
+    "tile1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile"
+    },
+    "level2": {
+        "id": "level2",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNDAwMTQwMDBiMDMwODA4MDgwODA4MDgwODBkMDgwODA4MDgwODA4MDgwODAyMGIwYjA5MDMwODA4MDgwODA4MDgwODA4MDgwZDA4MDgwODA4MDIwNzBiMGIwOTA5MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA3MTAwYjBiMDkwOTA1MDMwODA4MDgwODA4MDgwZDA4MDgwODAyMDUxMDA3MGIwYjA5MDkwNTA5MDUwNTA1MDUwNTA1MDUwNTA1MDUwNzA1MDcwNzBiMGIwOTA5MDUwZTA1MDMwZDA4MDgwODA4MDgwMjA1MDcwNTA3MDcwYjBiMDkwOTA1MDkwNTA5MDUwNTA1MDUwNTA1MDcwNTA3MDUwNzEwMGIwYjBlMDkwNTA5MDUwOTA1MDMwODA4MDIwNTA3MDUxMDA1MDcxMDBiMGIwOTBlMDUwOTA1MDkwNTAxMGEwYTA0MDUxMDA1MDcwNTA3MDcwYjBiMDkwOTA1MDkwNTA5MDUwNTA1MDUwNTA1MDcwNTA3MDUxMDA3MGIwYjBlMDkwNTA5MDUwMTBhMTExMTAwMDAwYTA0MDUxMDA1MDcwNzBiMGIwOTA5MDUwOTA1MDUwNTAwMDAwNTA1MDUwNTA1MDcwNTA3MDcwYjBiMDkwOTA1MDEwYTBmMGEwYzA2MDYwYzBmMGEwYTA0MDUwNzA3MGIwYjA5MDkwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDcwNzBiMGIwOTAxMGEwYTBmMGEwYTBhMDYwNjBhMGEwYTBmMGEwYTA0MDcwYjBiMDEwYTBmMGEwYTBhMGEwYzA2MDYwYzBmMGEwYTBhMGEwYTA0MGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMGIwYjBiMjAyMjIyMjIyMjIyMjIyMjIyMDIyMDIyMjIyMjIyMjIyMjIyMjIwMjIwMDIwMDAwMDAwMDAwMDAyMDAyMjAwMjIyMjIyMjIyMjIyMjIwMDIyMDAyMDIwMDAwMDAwMDIwMjAwMjIwMDIwMjIyMjIyMjIyMjAyMDAyMjAwMjAyMDIwMDAwMjAyMDIwMDIyMDAyMDIwMjIyMjIyMDIwMjAwMjIwMDIwMjAyMjIyMjIwMjAyMDAyMjAwMjAyMDIwMDAwMjAyMDIwMDIyMDAyMDIyMjAyMjAyMjIwMjAwMjIwMDIwMjAwMDAwMDAwMjAyMDAyMjAwMjIyMjIwMjIwMjIyMjIwMDIyMDAyMDAwMDAwMDAwMDAwMjAwMjIwMjIyMjIyMDIyMDIyMjIyMjAyMjAyMjIyMjIwMjIwMjIyMjIyMDIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.greenInnerSouthWest",
+            "sprites.dungeon.greenInnerNorthEast",
+            "sprites.dungeon.greenInnerNorthWest",
+            "sprites.dungeon.greenInnerSouthEast",
+            "sprites.dungeon.floorLight0",
+            "sprites.dungeon.stairNorth",
+            "sprites.dungeon.greenOuterWest0",
+            "sprites.dungeon.greenOuterSouth1",
+            "sprites.dungeon.greenOuterEast0",
+            "sprites.dungeon.greenOuterNorth0",
+            "sprites.castle.tileDarkGrass1",
+            "sprites.dungeon.greenOuterNorth2",
+            "sprites.dungeon.greenOuterSouth0",
+            "sprites.dungeon.greenOuterEast1",
+            "sprites.dungeon.greenOuterNorth1",
+            "sprites.dungeon.greenOuterWest1",
+            "sprites.dungeon.floorLight2"
+        ],
+        "displayName": "level"
+    },
+    "level1": {
+        "id": "level1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNDAwMTQwMDAyMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMGQwMzBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBlMDMwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwZTAzMGEwYTBhMGEwMjAxMDEwMTAxMDEwMTBjMDEwMTAxMGQwYTBhMGUwMzBhMGEwYTBhMDMwMjAxMDEwMTBkMGEwYTBhMGEwYTBlMGEwYTBlMDMwMjAxMGMwMTA1MDAwYTBhMGEwZTBhMGEwYTBhMGEwZTBhMGEwZTAzMDAwYTBhMGEwYTAzMGEwYTBhMDQwMTAxMGQwYTBhMGUwYTBhMGUwMzAzMGEwYTBhMGEwYjBhMGEwYTBhMGEwYTBlMGEwYTBlMGEwYTBlMDMwMzBhMGEwYTBhMDMwYTBhMGEwYTBhMGEwZTBhMGEwZTBhMGEwZTAzMDYwNzA5MGEwYTAzMGEwYTBhMGEwYTBhMGUwYTBhMGUwYTBhMGUwYTBhMGEwMzBhMGEwMzBhMGEwYTBhMGEwYTBlMGEwYTBlMGEwYTBlMGEwYTBhMDMwYTBhMDMwYTBhMGEwYTBhMGEwZTBhMGEwZTBhMGEwZTBhMGEwYTAzMGEwYTAzMTAxMTBhMGEwYTBmMGUwYTBhMGUwYTBhMGUwYTBhMGEwMzBhMGEwNjA3MDcwNzA3MDcwNzA4MGEwYTBlMGEwYTBlMGEwYTAzMDMwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwZTBhMGEwZTBhMGEwMzAzMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGUwYTBhMGUwYTBhMDMwNjA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA4MGEwYTBlMGEwYTAzMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwZTBhMGEwYjBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGUwYTBhMDYwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA4MjIyMjIyMjIyMjIyMjIyMjIyMjIwMjAwMDAwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMDAwMDIwMDIwMDIwMjIyMjIyMjAyMjAyMjAwMjAwMjAyMjIyMDIwMDAwMDIyMDIyMDIyMjAyMDAwMjAwMDAwMjIwMjIwMDAwMDIwMDIyMjIwMDAyMjAyMjAwMDAwMDAwMDAyMDAwMDIyMDIyMDAwMDAyMDAwMDIwMDAwMjIwMjIyMjAwMDIwMDAwMjAwMDAyMjAyMjIyMDAwMjAwMDAyMDAwMDIyMDAwMjIwMDAyMDAwMDIwMDAwMjIwMDAyMjAwMDIwMDAwMjAwMDAyMjAwMDIyMDAyMjIyMjIyMjAwMDIyMDAwMjIwMDAwMDAwMDAwMDAwMjIwMDAyMjAwMDAwMDAwMDAwMDAyMjAwMDIyMjIyMjIyMjIyMjIyMDIyMDAwMDIwMDAwMDAwMDAwMDAwMDIwMDAwMDAwMDAwMDAwMDAwMDAwMjAwMDIyMjIyMjIyMjIyMjIyMjIyMg==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.greenOuterNorth0",
+            "sprites.dungeon.greenOuterNorthWest",
+            "sprites.dungeon.greenOuterWest0",
+            "sprites.dungeon.greenInnerSouthWest",
+            "sprites.dungeon.greenInnerSouthEast",
+            "sprites.dungeon.greenOuterSouthEast",
+            "sprites.dungeon.greenOuterSouth1",
+            "sprites.dungeon.greenOuterSouthWest",
+            "sprites.dungeon.greenInnerNorthEast",
+            "sprites.dungeon.floorLight0",
+            "sprites.dungeon.stairWest",
+            "sprites.dungeon.stairNorth",
+            "sprites.dungeon.greenOuterNorthEast",
+            "sprites.dungeon.greenOuterEast0",
+            "sprites.dungeon.floorLight1",
+            "sprites.dungeon.floorLight3",
+            "sprites.dungeon.floorLight4"
+        ],
+        "displayName": "level1"
+    },
+    "level3": {
+        "id": "level3",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNDAwMTQwMDA3MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDYwNDAwMDAwMDAwMDAwMDAwMGMwZDBkMGIwMDAwMDAwMDAwMDAwMDAzMDQwMDE4MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxNzAwMDAwMzA0MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDMwNDAwMDAxNzAwMDAwMDAwMDAwMDAwMDAwMDE4MDAwMDAwMDAwMDAzMDQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMzA0MDAwMDAwMDAxODAwMDAwMDAwMTcwMDAwMDAwMDAwMTcwMDAwMDMwNDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAzMDQwMDE3MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMzA0MDAwMDAwMDAxNzAwMTkxOTAwMDAwMDAwMDAwMDAwMDAwMDAwMDMwNDAwMDAwMDAwMDAwMDE5MTkwMDAwMDAwMDAwMDAwMDAwMDAwMDAzMDQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMzA0MDcwYTA4MDgwODBhMDYwMDAwMDAwMDAwMTgwMDAwMDAwMDAwMDMwNDA0MDAwMDE4MDAwMDA5MDAwMDAwMTcwMDAwMDAwMDBjMGQwYjAzMDQwNDE4MDAwMDAwMTgwOTAwMDAwMDAwMDAwMDAwMDAxMjE0MTEwMzA0MDQwMDAwMDAwMDAwMDkwMDAwMDAwMDAwMDAwMDAwMTIxNTExMDMwNDA0MDAxNzAwMTcwMDA5MDAwMDE4MDAwMDAwMDAwMDEyMTYxMTAzMDQwNDAwMDAwMDAwMDAwOTAwMDAwMDAwMDAxODAwMDAxMjEzMTEwMzA0MDQwMDAwMDAwMDAwMDkwMDAwMDAwMDAwMDAwMDAwMGUxMDBmMDMwNTAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAxMjIyMjIyMjIyMjIyMjIyMjIyMjIwMjAwMDAwMDIyMjIwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDIyMDAwMDIwMDIwMDAwMDAwMDAwMjIwMDAwMjAwMjAwMDAwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMDAwMDIwMjIyMDIyMjAwMDAwMDAwMDAwMjAyMjAwMDAyMDAwMDAwMDAwMjIyMjIyMDAwMDIwMDAwMDAwMDAyMjIyMjIwMDAwMjAwMDAwMDAwMDIyMjIyMjAwMDAyMDAwMDAwMDAwMjIyMjIyMDAwMDIwMDAwMDAwMDAyMjIyMjIwMDAwMjAwMDAwMDAwMDIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMg==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.greenOuterSouthWest",
+            "sprites.dungeon.greenOuterSouth0",
+            "sprites.dungeon.greenOuterEast0",
+            "sprites.dungeon.greenOuterWest1",
+            "sprites.dungeon.greenOuterSouthEast",
+            "sprites.dungeon.greenOuterNorthEast",
+            "sprites.dungeon.greenOuterNorthWest",
+            "sprites.dungeon.greenOuterNorth0",
+            "sprites.dungeon.greenOuterEast1",
+            "sprites.dungeon.stairSouth",
+            "sprites.dungeon.darkGroundNorthEast0",
+            "sprites.dungeon.darkGroundNorthWest0",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundCenter",
+            "sprites.jewels.jewel4",
+            "sprites.jewels.jewel1",
+            "sprites.jewels.jewel3",
+            "sprites.jewels.jewel5",
+            "sprites.dungeon.hazardSpike",
+            "sprites.castle.tilePath3"
+        ],
+        "displayName": "level0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
